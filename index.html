@@ -26,6 +26,37 @@
         ul {
             margin-left: 20px;
         }
+
+        .tabs {
+    display: flex;
+    gap: 8px;
+    margin: 16px 0 24px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+  }
+
+  .tab-button {
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    background: #f6f6f6;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  .tab-button[aria-selected="true"] {
+    background: #007aff;
+    color: #fff;
+    border-color: #007aff;
+  }
+
+  .tab-content {
+    display: none;
+  }
+
+  .tab-content.is-active {
+    display: block;
+  }
     </style>
 </head>
 
@@ -154,7 +185,7 @@
 </div>
 
 <div id="panel-howto" class="tab-content" role="tabpanel" aria-labelledby="tab-howto">
-  <h1>FocusWay の使い方</h1>
+  <h1>アプリの使い方</h1>
 
   <h2>1. 学習スポット（お気に入り）の登録</h2>
   <p>地図上で場所を選び、お気に入りとして登録します。</p>
