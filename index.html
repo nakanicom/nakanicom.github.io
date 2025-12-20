@@ -171,6 +171,27 @@
     <li>通知が来ません → 通知許可・省電力・バックグラウンド設定を確認してください。</li>
   </ul>
 </div>
+    
+<script>
+  (function () {
+    const tabs = Array.from(document.querySelectorAll('.tab-button'));
+    const panels = Array.from(document.querySelectorAll('.tab-content'));
+
+    function activate(tab) {
+      const targetId = tab.getAttribute('aria-controls');
+
+      tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+      panels.forEach(p => p.classList.remove('is-active'));
+
+      tab.setAttribute('aria-selected', 'true');
+      document.getElementById(targetId).classList.add('is-active');
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activate(tab));
+    });
+  })();
+</script>
 
 </body>
 </html>
