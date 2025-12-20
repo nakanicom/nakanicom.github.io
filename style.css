@@ -1,0 +1,34 @@
+<style>
+  /* 既存CSSはそのまま */
+
+  .tabs {
+    display: flex;
+    gap: 8px;
+    margin: 16px 0 24px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+  }
+
+  .tab-button {
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    background: #f6f6f6;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  .tab-button[aria-selected="true"] {
+    background: #007aff;
+    color: #fff;
+    border-color: #007aff;
+  }
+
+  .tab-content {
+    display: none;
+  }
+
+  .tab-content.is-active {
+    display: block;
+  }
+</style>
